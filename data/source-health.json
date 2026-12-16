@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-14",
+  "checked_utc": "2026-12-16",
   "sources_total": 52,
   "reachable": 44,
   "blocked": 0,
@@ -8,16 +8,16 @@
       "status": "reachable",
       "http": 200,
       "final_url": "https://2026.ieeenano.org/student-design-competition/",
-      "sha256": "b3be21422e433cff",
-      "checked_utc": "2026-12-14",
+      "sha256": "0a4ccc47963dfd59",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://2027.emcsipi.org/programs/student-hardware-competition/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://2027.emcsipi.org/programs/student-hardware-competition/",
-      "sha256": "4934546065d23b1e",
-      "checked_utc": "2026-12-14",
+      "sha256": "1934c763844bf083",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://acm-ieee-sec.org/2026/student_innovation_challenge.php": {
@@ -25,7 +25,7 @@
       "http": 200,
       "final_url": "https://acm-ieee-sec.org/2026/student_innovation_challenge.php",
       "sha256": "ed9e23471a2b6e54",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://blog.janestreet.com/protocol-emulator-asic-competition/": {
@@ -33,23 +33,23 @@
       "http": 200,
       "final_url": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
       "sha256": "44bfd72327094748",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://easyeda.com/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://easyeda.com/",
-      "sha256": "f96dc46d6250ebbc",
-      "checked_utc": "2026-12-14",
+      "sha256": "636e30d2e2941c0d",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://ectc.net/ectc-competition/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ectc.net/ectc-competition/",
-      "sha256": "22c29fcb0b15ead3",
-      "checked_utc": "2026-12-14",
+      "sha256": "574f2f4f390c65f2",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://engagestandards.ieee.org/cybersecurity-hackathon-2027": {
@@ -57,57 +57,57 @@
       "http": 200,
       "final_url": "https://engagestandards.ieee.org/cybersecurity-hackathon-2027",
       "sha256": "307863cb9e103720",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://engineering.rice.edu/rice360/": {
       "status": "unreachable",
       "error": "HTTP Error 404: Not Found",
-      "checked_utc": "2026-12-14"
+      "checked_utc": "2026-12-16"
     },
     "https://enotice.vtools.ieee.org/public/205447": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://enotice.vtools.ieee.org/public/205447",
-      "sha256": "984f5766d07082f0",
-      "checked_utc": "2026-12-14",
+      "sha256": "1839112cc0687e8e",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://fleps2026.ieee.org/": {
       "status": "unreachable",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_utc": "2026-12-14"
+      "checked_utc": "2026-12-16"
     },
     "https://fossee.in/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://fossee.in/",
-      "sha256": "9f9800064a764143",
-      "checked_utc": "2026-12-14",
+      "sha256": "796a71bd84ec5dc5",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://iccad.com/2026/cadathlon-at-iccad-2026": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://iccad.com/2026/cadathlon-at-iccad-2026",
-      "sha256": "9deabb7dda21ed91",
-      "checked_utc": "2026-12-14",
+      "sha256": "ef1d1573d4865a0f",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://ieee-biosensors.org/2026/awards": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ieee-biosensors.org/2026/awards",
-      "sha256": "08a31b921a5dcff8",
-      "checked_utc": "2026-12-14",
+      "sha256": "4b6fea889c2e4e5e",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://ieee-cas.org/2027-student-design-competition-details-and-official-rules": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ieee-cas.org/2027-student-design-competition-details-and-official-rules",
-      "sha256": "ed85810b42977f90",
-      "checked_utc": "2026-12-14",
+      "sha256": "9202cb931fcc6ed4",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://ieee-edtm.org/": {
@@ -115,39 +115,39 @@
       "http": 200,
       "final_url": "https://ieee-edtm.org/",
       "sha256": "6004ad7556fdc0f6",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html"
     },
     "https://ieee-iedm.org/submission-details/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ieee-iedm.org/submission-details/",
-      "sha256": "49b6351c29516605",
-      "checked_utc": "2026-12-14",
+      "sha256": "8f5742fd809abdcf",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://ieee-ius.org/2026/authors/call-for-papers": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ieee-ius.org/2026/authors/call-for-papers",
-      "sha256": "6c67c873033fe158",
-      "checked_utc": "2026-12-14",
+      "sha256": "3cd26ce172d73ed0",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://ieee-sensors.org/myosa/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ieee-sensors.org/myosa/",
-      "sha256": "d47e964bd84cb255",
-      "checked_utc": "2026-12-14",
+      "sha256": "29f04de0291427ce",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://ieeeaps.org/education/research-and-travel-grants": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ieeeaps.org/education/research-and-travel-grants",
-      "sha256": "51ba787dc8ab7fc1",
-      "checked_utc": "2026-12-14",
+      "sha256": "3d86dbe8d51b6072",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://ieeenems2027.com/pages/awards": {
@@ -155,15 +155,15 @@
       "http": 200,
       "final_url": "https://ieeenems2027.com/pages/awards",
       "sha256": "9f22e9063bc75250",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html"
     },
     "https://ieeer8.org/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ieeer8.org/",
-      "sha256": "6fd85c6a7e9bc791",
-      "checked_utc": "2026-12-14",
+      "sha256": "7851399a36e85909",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://ieomsociety.org/qatar2027/competitions/": {
@@ -171,79 +171,79 @@
       "http": 200,
       "final_url": "https://ieomsociety.org/qatar2027/competitions/",
       "sha256": "b7bd6a8505b3a950",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://ims-ieee.org/technical-program-event-view/56": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ims-ieee.org/technical-program-event-view/56",
-      "sha256": "e56fabe4fd547e2f",
-      "checked_utc": "2026-12-14",
-      "content_type": "text/html; charset=UTF-8"
+      "sha256": "065f0c96322ff92a",
+      "checked_utc": "2026-12-16",
+      "content_type": "text/html; charset=utf-8"
     },
     "https://ims-ieee.org/technicalpapercompetitions": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://ims-ieee.org/technicalpapercompetitions",
-      "sha256": "b7d96172209382e5",
-      "checked_utc": "2026-12-14",
-      "content_type": "text/html; charset=UTF-8"
+      "sha256": "af3a2aaef6abae03",
+      "checked_utc": "2026-12-16",
+      "content_type": "text/html; charset=utf-8"
     },
     "https://oe-a.org/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://oe-a.org/",
-      "sha256": "1e99d51286677811",
-      "checked_utc": "2026-12-14",
+      "sha256": "52647e0b22cedaa8",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://radarconf2027.org/student-paper-competition/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://radarconf2027.org/student-paper-competition/",
-      "sha256": "d4cbb73cc11000e8",
-      "checked_utc": "2026-12-14",
+      "sha256": "02432230ce0cda02",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://semifoundation.org/chip-the-future-challenge/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://semifoundation.org/chip-the-future-challenge/",
-      "sha256": "1d299b2c773cc3fc",
-      "checked_utc": "2026-12-14",
+      "sha256": "2941d5682d944994",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://signalprocessingsociety.org/community-involvement/signal-processing-cup-draft": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://signalprocessingsociety.org/community-involvement/signal-processing-cup-draft",
-      "sha256": "2608c107b6c69c39",
-      "checked_utc": "2026-12-14",
+      "sha256": "cbd820c7a281178f",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://sscs.ieee.org/education/sscs-student-circuit-contest/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://sscs.ieee.org/education/sscs-student-circuit-contest/",
-      "sha256": "703c6cf0fd2ffeca",
-      "checked_utc": "2026-12-14",
+      "sha256": "3282cf7613e3ea67",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://sscs.ieee.org/membership/awards/ieee-sscs-code-a-chip-travel-grant-awards/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://sscs.ieee.org/membership/awards/ieee-sscs-code-a-chip-travel-grant-awards/",
-      "sha256": "e2f745f7eb735de0",
-      "checked_utc": "2026-12-14",
+      "sha256": "102d9d54d9cefae6",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://sscs.ieee.org/technical-committees/tc-ose/sscs-pico-design-contest/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://sscs.ieee.org/technical-committees/tc-ose/sscs-pico-design-contest/",
-      "sha256": "6eebc5e730a15b23",
-      "checked_utc": "2026-12-14",
+      "sha256": "55bae715296a1d3f",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://students.ieee.org/student-opportunities/contests-for-students/": {
@@ -251,23 +251,23 @@
       "http": 200,
       "final_url": "https://students.ieee.org/student-opportunities/contests-for-students/",
       "sha256": "e979ebb802d224a0",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://tinytapeout.com/competitions/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://tinytapeout.com/competitions/",
-      "sha256": "f094f994b88afad1",
-      "checked_utc": "2026-12-14",
+      "sha256": "68086d73d1740db0",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://vlsid.org/call-for-tapeout-contest/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://vlsid.org/call-for-tapeout-contest/",
-      "sha256": "85a18905983e2f9c",
-      "checked_utc": "2026-12-14",
+      "sha256": "860d48e2b821e8ac",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://www.a-sscc2026.org/": {
@@ -275,36 +275,36 @@
       "http": 200,
       "final_url": "https://www.a-sscc2026.org/",
       "sha256": "ad6c3c2e3d3ec084",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://www.amd.com/en/corporate/university-program/design-contests.html": {
       "status": "unreachable",
       "error": "The read operation timed out",
-      "checked_utc": "2026-12-14"
+      "checked_utc": "2026-12-16"
     },
     "https://www.aspdac.com/aspdac2027/cfd/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://www.aspdac.com/aspdac2027/cfd/",
       "sha256": "5a463f818d55aec3",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://www.hackster.io/contests/infineon-boss-battle": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://www.hackster.io/contests/infineon-boss-battle",
-      "sha256": "179f9ca0a54e0233",
-      "checked_utc": "2026-12-14",
+      "sha256": "68f3a7c1b2d1cb59",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://www.hackster.io/contests/sustain-the-system/overview": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://www.hackster.io/contests/sustain-the-system/overview",
-      "sha256": "b4833ba3e661aed2",
-      "checked_utc": "2026-12-14",
+      "sha256": "1ea77f38fbe07f88",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://www.huawei.com/minisite/ict-competition-2025-2026-global/en/": {
@@ -312,7 +312,7 @@
       "http": 200,
       "final_url": "https://www.huawei.com/minisite/ict-competition-2025-2026-global/en/",
       "sha256": "aaad771ac4f4f138",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html"
     },
     "https://www.iccad-contest.org/": {
@@ -320,72 +320,72 @@
       "http": 200,
       "final_url": "https://www.iccad-contest.org/",
       "sha256": "9d2c57064ead5642",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=utf-8"
     },
     "https://www.ieee-array.org/student-competition": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://www.ieee-array.org/student-competition",
-      "sha256": "bad1e022a1598f30",
-      "checked_utc": "2026-12-14",
+      "sha256": "220280fcfe7d761b",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html;charset=utf-8"
     },
     "https://www.ieee-pels.org/membership/international-future-energy-challenge/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://www.ieee-pels.org/membership/international-future-energy-challenge/",
-      "sha256": "3801a17340ab682f",
-      "checked_utc": "2026-12-14",
+      "sha256": "c7a00287a0534da0",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://www.ieee-pels.org/membership/student-competitions/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://www.ieee-pels.org/membership/student-competitions/",
-      "sha256": "83c0478d7ff43e17",
-      "checked_utc": "2026-12-14",
+      "sha256": "ce7e620549bfd986",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://www.imaps.org/": {
       "status": "unreachable",
       "error": "HTTP Error 403: Forbidden",
-      "checked_utc": "2026-12-14"
+      "checked_utc": "2026-12-16"
     },
     "https://www.iquhack.org/": {
       "status": "unreachable",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_utc": "2026-12-14"
+      "checked_utc": "2026-12-16"
     },
     "https://www.microchip.com/en-us/campaigns/polarfire-fpga-design-contest": {
       "status": "unreachable",
       "error": "HTTP Error 403: Forbidden",
-      "checked_utc": "2026-12-14"
+      "checked_utc": "2026-12-16"
     },
     "https://www.mu-sic.tohoku.ac.jp/ican/ican2026/summary.html": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://www.mu-sic.tohoku.ac.jp/ican/ican2026/summary.html",
       "sha256": "30bf19d62022c5b7",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://www.nxp.com/support/microsites/cup/cup%3ACUP-NXPCUP": {
       "status": "unreachable",
       "error": "HTTP Error 404: Not Found",
-      "checked_utc": "2026-12-14"
+      "checked_utc": "2026-12-16"
     },
     "https://www.pcbway.com/contest/": {
       "status": "unreachable",
       "error": "HTTP Error 404: Not Found",
-      "checked_utc": "2026-12-14"
+      "checked_utc": "2026-12-16"
     },
     "https://www.radiowirelessweek.org/": {
       "status": "reachable",
       "http": 200,
       "final_url": "https://www.radiowirelessweek.org/",
-      "sha256": "71fe82be1227f271",
-      "checked_utc": "2026-12-14",
+      "sha256": "8ce3213d86f0c9f6",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     },
     "https://www.vlsisymposium.org/about.html": {
@@ -393,7 +393,7 @@
       "http": 200,
       "final_url": "https://www.vlsisymposium.org/about.html",
       "sha256": "f78e78f898962da8",
-      "checked_utc": "2026-12-14",
+      "checked_utc": "2026-12-16",
       "content_type": "text/html; charset=UTF-8"
     }
   }
