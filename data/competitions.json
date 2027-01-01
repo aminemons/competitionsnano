@@ -11,7 +11,7 @@
       "Electronic and optoelectronic materials",
       "Signal processing and AI"
     ],
-    "last_automatic_check": "2026-12-31"
+    "last_automatic_check": "2027-01-01"
   },
   "records": [
     {
@@ -57,7 +57,7 @@
       "discipline": "RF & antennas",
       "source": "https://enotice.vtools.ieee.org/public/205447",
       "deadline": "2026-12-31",
-      "status": "open",
+      "status": "closed",
       "format": "Worldwide · Kyoto final",
       "eligibility": "2–5 students; at least half undergraduate. Years 1–3 count as undergraduate in five-year integrated degrees. AP-S member mentor required. ENSNN year-four student does not automatically count as an undergraduate.",
       "requirements": "Reconfigurable receive-only sensing/communications antenna; 4-page proposal & budget by Dec 31; working demo if shortlisted.",
